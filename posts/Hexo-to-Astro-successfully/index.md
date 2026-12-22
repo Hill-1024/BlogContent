@@ -4,6 +4,7 @@ published: 2025-11-03
 tags: [Hexo, Astro, 博客]
 category: 杂谈
 alias: "从hexo迁移到astro"
+image: "./cover.jpg"
 draft: false
 ---
 

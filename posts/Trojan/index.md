@@ -4,6 +4,7 @@ published: 2025-11-13
 tags: [Trojan, 代理, 教程]
 category: 教程
 alias: "trojan部署教程"
+image: "./cover.jpg"
 draft: false
 ---
 # 前言

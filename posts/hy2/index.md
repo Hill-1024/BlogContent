@@ -4,6 +4,7 @@ published: 2025-09-27
 tags: [Hysteria2, 代理, 教程]
 category: 教程
 alias: "hysteria2部署教程"
+image: "./cover.jpg"
 draft: false
 ---
 

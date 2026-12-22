@@ -5,6 +5,7 @@ description: 一个实现莫奈取色的Capacitor插件
 tags: [项目, Capacitor]
 category: '项目'
 alias: "monet-color项目"
+image: "./cover.jpg"
 draft: false
 ---
 # 项目链接

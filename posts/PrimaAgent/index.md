@@ -5,6 +5,7 @@ description: 回顾我的agent学习之旅的起始点
 tags: [Agent]
 category: 杂谈
 alias: "代码库里找到的原始agent"
+image: "./cover.jpg"
 draft: false
 ---
 

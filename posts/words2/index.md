@@ -5,6 +5,7 @@ tags: [杂谈, 思考, AI]
 category: '杂谈'
 author: Hill
 alias: "对人工智能祛魅"
+image: "./cover.jpg"
 draft: false
 ---
 

@@ -5,6 +5,7 @@ tags: [杂谈, 思考, AI]
 category: '杂谈'
 author: Hill
 alias: "技术叙事与需求陷阱"
+image: "./cover.jpg"
 draft: false
 ---
 

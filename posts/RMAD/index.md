@@ -4,6 +4,7 @@ published: 2026-04-03
 tags: [跨平台, 前端]
 category: Tech
 alias: "快速开发构建方式"
+image: "./cover.jpg"
 draft: false
 ---
 

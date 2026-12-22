@@ -5,6 +5,7 @@ description: '以 Matt Pocock 的 skills 工具包为底座，讲清楚 SDD 的�
 tags: [AI, Agent, SDD, TDD]
 category: Tech
 alias: "SDD与TDD协作流水线"
+image: "./cover.jpg"
 draft: false
 ---
 

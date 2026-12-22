@@ -6,6 +6,7 @@ tags: [杂谈, 思考, AI]
 category: '杂谈'
 author: Hill
 alias: "允许自己拥有一个3.5时期"
+image: "./cover.jpg"
 draft: false
 ---
 
