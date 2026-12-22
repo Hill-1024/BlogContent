@@ -42,7 +42,7 @@ export const friendsData: FriendItem[] = [
         imgurl: "https://xihale.top/_astro/avatar.DGynp9Uf_ZyoA79.webp",
         desc: "宁肯少些，也要好些",
         siteurl: "https://xihale.top/",
-        tags: [],
+        tags: ["goke", "A&D"],
     },
     {
         id: 5,
@@ -98,7 +98,7 @@ export const friendsData: FriendItem[] = [
         imgurl: "https://keronshans.top/avatar.jpg",
         desc: "这里是一直会打字的小猫...",
         siteurl: "https://keronshans.top/",
-        tags: [],
+        tags: ["ACM"],
     },
     {
         id: 12,
