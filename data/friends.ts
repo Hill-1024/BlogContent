@@ -108,6 +108,14 @@ export const friendsData: FriendItem[] = [
         siteurl: "https://f4ghkgsr.xyz/",
         tags: [],
     },
+    {
+        id: 13,
+        title: "Hermes37",
+        imgurl: "https://hermes37.com/avatar.jpg",
+        desc: "数学、哲学、文学、心理与爱",
+        siteurl: "https://hermes37.com/",
+        tags: [],
+    },
 ];
 
 // 获取所有友情链接数据
