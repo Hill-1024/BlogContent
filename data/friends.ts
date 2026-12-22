@@ -100,6 +100,14 @@ export const friendsData: FriendItem[] = [
         siteurl: "https://keronshans.top/",
         tags: [],
     },
+    {
+        id: 12,
+        title: "f4ghkgsr",
+        imgurl: "https://f4ghkgsr.xyz/uploads/mvq24lqa-f569kwf2.jpg",
+        desc: "一块自己的小天地",
+        siteurl: "https://f4ghkgsr.xyz/",
+        tags: [],
+    },
 ];
 
 // 获取所有友情链接数据
