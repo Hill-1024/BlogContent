@@ -57,7 +57,7 @@ export const friendsData: FriendItem[] = [
         title: "今朝酒",
         imgurl: "https://avatars.githubusercontent.com/u/140333531?v=4",
         desc: "你好，我是今朝酒。",
-        siteurl: "https://www.kesazake.top/",
+        siteurl: "https://kesazake.top/",
         tags: ["A&D"],
     },
     {
