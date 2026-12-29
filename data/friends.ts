@@ -116,6 +116,14 @@ export const friendsData: FriendItem[] = [
         siteurl: "https://hermes37.com/",
         tags: [],
     },
+    {
+        id: 14,
+        title: "CZY",
+        imgurl: "https://czy.ee/media/b85b3b0435c5.jpg",
+        desc: "音乐、学习和生活。写一点 Go 和分布式系统，一点算法，也写听过的现场和唱片。",
+        siteurl: "https://czy.ee/",
+        tags: [],
+    },
 ];
 
 // 获取所有友情链接数据
