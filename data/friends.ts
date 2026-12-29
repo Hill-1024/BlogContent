@@ -39,9 +39,9 @@ export const friendsData: FriendItem[] = [
     {
         id: 4,
         title: "xihale",
-        imgurl: "https://xihale.top/_astro/avatar.DGynp9Uf_ZyoA79.webp",
+        imgurl: "https://xeed.ink/favicon.svg",
         desc: "宁肯少些，也要好些",
-        siteurl: "https://xihale.top/",
+        siteurl: "https://xeed.ink/",
         tags: ["goke", "A&D"],
     },
     {
