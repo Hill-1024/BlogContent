@@ -65,8 +65,8 @@ export const friendsData: FriendItem[] = [
         title: "L1nSn0w",
         imgurl: "https://avatars.githubusercontent.com/u/99076044?v=4",
         desc: "无限进步",
-        siteurl: "https://blog.sn0w.fyi",
-        tags: [],
+        siteurl: "https://sn0w.fyi/blog/",
+        tags: ["Ech0"],
     },
     {
         id: 8,
